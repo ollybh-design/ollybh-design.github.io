@@ -24,6 +24,8 @@ jobs:
           touch build/portfolio/.nojekyll
       - name: Add the On Display project page
         run: cp -r on-display build/portfolio/on-display
+      - name: Add the GymSync site
+        run: cp -r gymsync build/portfolio/gymsync
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
