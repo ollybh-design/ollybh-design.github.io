@@ -26,6 +26,10 @@ jobs:
         run: cp -r on-display build/portfolio/on-display
       - name: Add the GymSync site
         run: cp -r gymsync build/portfolio/gymsync
+      - name: Add the Moth Sense case study
+        run: |
+          unzip -q moth-sense-site.zip -d mothsense-build
+          cp -r mothsense-build/moth-sense build/portfolio/moth-sense
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
